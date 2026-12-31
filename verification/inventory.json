@@ -1,0 +1,251 @@
+{
+  "objects": {
+    "01 Seat | Slats": {
+      "collection": "A | Seating and trim",
+      "parent": null,
+      "modifiers": [
+        "NODES",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M1 | Oiled oak"
+      ]
+    },
+    "02 Frame | Left": {
+      "collection": "B | Side frames and grips",
+      "parent": null,
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "03 Frame | Right": {
+      "collection": "B | Side frames and grips",
+      "parent": null,
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "04 Trim | Front": {
+      "collection": "A | Seating and trim",
+      "parent": null,
+      "modifiers": [
+        "NODES",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "05 Trim | Rear": {
+      "collection": "A | Seating and trim",
+      "parent": null,
+      "modifiers": [
+        "NODES",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "06 Support | Front": {
+      "collection": "C | Supports and shoe rack",
+      "parent": null,
+      "modifiers": [
+        "NODES",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "07 Support | Rear": {
+      "collection": "C | Supports and shoe rack",
+      "parent": null,
+      "modifiers": [
+        "NODES",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "08 Rack | Seven rails": {
+      "collection": "C | Supports and shoe rack",
+      "parent": null,
+      "modifiers": [
+        "NODES",
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M2 | Spruce powder coat"
+      ]
+    },
+    "09 Pad | Left front": {
+      "collection": "D | Rubber pads",
+      "parent": "02 Frame | Left",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M3 | Graphite rubber"
+      ]
+    },
+    "10 Pad | Left rear": {
+      "collection": "D | Rubber pads",
+      "parent": "02 Frame | Left",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M3 | Graphite rubber"
+      ]
+    },
+    "11 Pad | Right front": {
+      "collection": "D | Rubber pads",
+      "parent": "03 Frame | Right",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M3 | Graphite rubber"
+      ]
+    },
+    "12 Pad | Right rear": {
+      "collection": "D | Rubber pads",
+      "parent": "03 Frame | Right",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M3 | Graphite rubber"
+      ]
+    },
+    "13 Grip | Left": {
+      "collection": "B | Side frames and grips",
+      "parent": "02 Frame | Left",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M1 | Oiled oak"
+      ]
+    },
+    "14 Grip | Right": {
+      "collection": "B | Side frames and grips",
+      "parent": "03 Frame | Right",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M1 | Oiled oak"
+      ]
+    },
+    "15 Pins | Left": {
+      "collection": "B | Side frames and grips",
+      "parent": "02 Frame | Left",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M4 | Satin brass"
+      ]
+    },
+    "16 Pins | Right": {
+      "collection": "B | Side frames and grips",
+      "parent": "03 Frame | Right",
+      "modifiers": [
+        "BEVEL",
+        "WEIGHTED_NORMAL"
+      ],
+      "materials": [
+        "M4 | Satin brass"
+      ]
+    },
+    "Backdrop | Ground": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": [
+        "Studio | Ground"
+      ]
+    },
+    "Camera | Perspective study": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    },
+    "Camera | Plan": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    },
+    "Camera | Underside": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    },
+    "Light | Bounce": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    },
+    "Light | Edge": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    },
+    "Light | Front fill": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    },
+    "Light | North window": {
+      "collection": "Studio | Cameras and lighting",
+      "parent": null,
+      "modifiers": [],
+      "materials": []
+    }
+  },
+  "node_groups": [
+    "04 Trim | Front | Span",
+    "05 Trim | Rear | Span",
+    "06 Support | Front | Span",
+    "07 Support | Rear | Span",
+    "08 Rack | Seven rails | Span",
+    "A | Seat generator"
+  ],
+  "materials": [
+    "M1 | Oiled oak",
+    "M2 | Spruce powder coat",
+    "M3 | Graphite rubber",
+    "M4 | Satin brass",
+    "Studio | Ground"
+  ]
+}

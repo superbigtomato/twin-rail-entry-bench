@@ -1,0 +1,571 @@
+{
+  "version": "0.1.1",
+  "blender": "4.5.3 LTS",
+  "sha256_blend": "6f8f90eaca81e009e005c9cac1194730ef581ad93cd6db59ede546b5c06f2863",
+  "sha256_measure": "e725d1521d80d5ee52c005ba9ea26dd3bd04c9c81a28f1b6fb5466b1a2350cbe",
+  "auto_execute": false,
+  "online": false,
+  "normal_files": 5,
+  "displacements_rejected": 25,
+  "surface_gaps_rejected": 5,
+  "sample_pairs": 180,
+  "max_gap_mm": 0.0,
+  "max_abs_z_error_mm": 0.0,
+  "cases": [
+    {
+      "state": "original",
+      "params": [
+        750,
+        7,
+        6
+      ],
+      "contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "errors": [
+        {
+          "part": 9,
+          "axis": "Y",
+          "mm": 1000,
+          "rejected": "09 Pad | Left front bounds Y min: 805.0 vs -195"
+        },
+        {
+          "part": 10,
+          "axis": "Y",
+          "mm": -362,
+          "rejected": "10 Pad | Left rear bounds Y min: -195.0 vs 167"
+        },
+        {
+          "part": 11,
+          "axis": "X",
+          "mm": 1,
+          "rejected": "11 Pad | Right front bounds X min: 375.0 vs 374.0"
+        },
+        {
+          "part": 12,
+          "axis": "Z",
+          "mm": 1,
+          "rejected": "12 Pad | Right rear bounds Z min: 1.0 vs 0"
+        },
+        {
+          "part": 2,
+          "axis": "Y",
+          "mm": 8,
+          "rejected": "09 Pad | Left front bounds Y min: -187.0 vs -195"
+        }
+      ],
+      "left_front_foot_gap": {
+        "mm": 0.25,
+        "rejected": "09 Pad | Left front contact (-8, -7) frame base: 10.25 vs 10"
+      },
+      "restored": true
+    },
+    {
+      "state": "750-9-6",
+      "params": [
+        750,
+        9,
+        6
+      ],
+      "contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "errors": [
+        {
+          "part": 9,
+          "axis": "Y",
+          "mm": 1000,
+          "rejected": "09 Pad | Left front bounds Y min: 805.0 vs -195"
+        },
+        {
+          "part": 10,
+          "axis": "Y",
+          "mm": -362,
+          "rejected": "10 Pad | Left rear bounds Y min: -195.0 vs 167"
+        },
+        {
+          "part": 11,
+          "axis": "X",
+          "mm": 1,
+          "rejected": "11 Pad | Right front bounds X min: 375.0 vs 374.0"
+        },
+        {
+          "part": 12,
+          "axis": "Z",
+          "mm": 1,
+          "rejected": "12 Pad | Right rear bounds Z min: 1.0 vs 0"
+        },
+        {
+          "part": 2,
+          "axis": "Y",
+          "mm": 8,
+          "rejected": "09 Pad | Left front bounds Y min: -187.0 vs -195"
+        }
+      ],
+      "left_front_foot_gap": {
+        "mm": 0.25,
+        "rejected": "09 Pad | Left front contact (-8, -7) frame base: 10.25 vs 10"
+      },
+      "restored": true
+    },
+    {
+      "state": "840-9-6",
+      "params": [
+        840,
+        9,
+        6
+      ],
+      "contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "errors": [
+        {
+          "part": 9,
+          "axis": "Y",
+          "mm": 1000,
+          "rejected": "09 Pad | Left front bounds Y min: 805.0 vs -195"
+        },
+        {
+          "part": 10,
+          "axis": "Y",
+          "mm": -362,
+          "rejected": "10 Pad | Left rear bounds Y min: -195.0 vs 167"
+        },
+        {
+          "part": 11,
+          "axis": "X",
+          "mm": 1,
+          "rejected": "11 Pad | Right front bounds X min: 420.0 vs 419.0"
+        },
+        {
+          "part": 12,
+          "axis": "Z",
+          "mm": 1,
+          "rejected": "12 Pad | Right rear bounds Z min: 1.0 vs 0"
+        },
+        {
+          "part": 2,
+          "axis": "Y",
+          "mm": 8,
+          "rejected": "09 Pad | Left front bounds Y min: -187.0 vs -195"
+        }
+      ],
+      "left_front_foot_gap": {
+        "mm": 0.25,
+        "rejected": "09 Pad | Left front contact (-8, -7) frame base: 10.25 vs 10"
+      },
+      "restored": true
+    },
+    {
+      "state": "840-9-8",
+      "params": [
+        840,
+        9,
+        8
+      ],
+      "contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "errors": [
+        {
+          "part": 9,
+          "axis": "Y",
+          "mm": 1000,
+          "rejected": "09 Pad | Left front bounds Y min: 805.0 vs -195"
+        },
+        {
+          "part": 10,
+          "axis": "Y",
+          "mm": -362,
+          "rejected": "10 Pad | Left rear bounds Y min: -195.0 vs 167"
+        },
+        {
+          "part": 11,
+          "axis": "X",
+          "mm": 1,
+          "rejected": "11 Pad | Right front bounds X min: 420.0 vs 419.0"
+        },
+        {
+          "part": 12,
+          "axis": "Z",
+          "mm": 1,
+          "rejected": "12 Pad | Right rear bounds Z min: 1.0 vs 0"
+        },
+        {
+          "part": 2,
+          "axis": "Y",
+          "mm": 8,
+          "rejected": "09 Pad | Left front bounds Y min: -187.0 vs -195"
+        }
+      ],
+      "left_front_foot_gap": {
+        "mm": 0.25,
+        "rejected": "09 Pad | Left front contact (-8, -7) frame base: 10.25 vs 10"
+      },
+      "restored": true
+    },
+    {
+      "state": "restored",
+      "params": [
+        750,
+        7,
+        6
+      ],
+      "contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "errors": [
+        {
+          "part": 9,
+          "axis": "Y",
+          "mm": 1000,
+          "rejected": "09 Pad | Left front bounds Y min: 805.0 vs -195"
+        },
+        {
+          "part": 10,
+          "axis": "Y",
+          "mm": -362,
+          "rejected": "10 Pad | Left rear bounds Y min: -195.0 vs 167"
+        },
+        {
+          "part": 11,
+          "axis": "X",
+          "mm": 1,
+          "rejected": "11 Pad | Right front bounds X min: 375.0 vs 374.0"
+        },
+        {
+          "part": 12,
+          "axis": "Z",
+          "mm": 1,
+          "rejected": "12 Pad | Right rear bounds Z min: 1.0 vs 0"
+        },
+        {
+          "part": 2,
+          "axis": "Y",
+          "mm": 8,
+          "rejected": "09 Pad | Left front bounds Y min: -187.0 vs -195"
+        }
+      ],
+      "left_front_foot_gap": {
+        "mm": 0.25,
+        "rejected": "09 Pad | Left front contact (-8, -7) frame base: 10.25 vs 10"
+      },
+      "restored": true
+    }
+  ]
+}

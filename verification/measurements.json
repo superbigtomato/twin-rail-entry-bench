@@ -1,0 +1,1747 @@
+{
+  "runtime": {
+    "factory_startup": true,
+    "online_access": false,
+    "automatic_scripts": false,
+    "blend_file_count_in_isolated_folder": 1,
+    "external_resource_paths": 0,
+    "native_gn_groups": 6
+  },
+  "all_16_individually_visible": true,
+  "supports_visible_without_seat": true,
+  "other_vertices_unchanged_after_n_or_g": true,
+  "rubber_roughness_test": [
+    {
+      "M1 | Oiled oak": 0.37,
+      "M2 | Spruce powder coat": 0.32,
+      "M3 | Graphite rubber": 0.65,
+      "M4 | Satin brass": 0.28
+    },
+    {
+      "M1 | Oiled oak": 0.37,
+      "M2 | Spruce powder coat": 0.32,
+      "M3 | Graphite rubber": 0.3,
+      "M4 | Satin brass": 0.28
+    }
+  ],
+  "negative_control": {
+    "shift_of_slat_5_mm": 0.25,
+    "gaps_mm": [
+      6.0,
+      6.0,
+      6.0,
+      6.25,
+      5.75,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "rejected": true
+  },
+  "states": [
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 750.0,
+      "N": 7,
+      "G": 6.0,
+      "slats_x_mm": [
+        [
+          -375.0,
+          -273.0
+        ],
+        [
+          -267.0,
+          -165.0
+        ],
+        [
+          -159.0,
+          -57.0
+        ],
+        [
+          -51.0,
+          51.0
+        ],
+        [
+          57.0,
+          159.0
+        ],
+        [
+          165.0,
+          267.0
+        ],
+        [
+          273.0,
+          375.0
+        ]
+      ],
+      "slat_widths_mm": [
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0
+      ],
+      "gaps_mm": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ],
+      "max_slat_error_mm": 0.0,
+      "frame_centers_mm": [
+        -390.0,
+        390.0
+      ],
+      "spans_trim_support_rack_mm": [
+        750.0,
+        750.0,
+        750.0,
+        750.0,
+        750.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 12512,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 750.0,
+      "N": 9,
+      "G": 6.0,
+      "slats_x_mm": [
+        [
+          -375.0,
+          -297.0
+        ],
+        [
+          -291.0,
+          -213.0
+        ],
+        [
+          -207.0,
+          -129.0
+        ],
+        [
+          -123.0,
+          -45.0
+        ],
+        [
+          -39.0,
+          39.0
+        ],
+        [
+          45.0,
+          123.0
+        ],
+        [
+          129.0,
+          207.0
+        ],
+        [
+          213.0,
+          291.0
+        ],
+        [
+          297.0,
+          375.0
+        ]
+      ],
+      "slat_widths_mm": [
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0
+      ],
+      "gaps_mm": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ],
+      "max_slat_error_mm": 0.0,
+      "frame_centers_mm": [
+        -390.0,
+        390.0
+      ],
+      "spans_trim_support_rack_mm": [
+        750.0,
+        750.0,
+        750.0,
+        750.0,
+        750.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 13104,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 840.0,
+      "N": 9,
+      "G": 6.0,
+      "slats_x_mm": [
+        [
+          -420.0,
+          -332.0
+        ],
+        [
+          -326.0,
+          -238.0
+        ],
+        [
+          -232.0,
+          -144.0
+        ],
+        [
+          -138.0,
+          -50.0
+        ],
+        [
+          -44.0,
+          44.0
+        ],
+        [
+          50.0,
+          138.0
+        ],
+        [
+          144.0,
+          232.0
+        ],
+        [
+          238.0,
+          326.0
+        ],
+        [
+          332.0,
+          420.0
+        ]
+      ],
+      "slat_widths_mm": [
+        88.0,
+        88.0,
+        88.0,
+        88.0,
+        88.0,
+        88.0,
+        88.0,
+        88.0,
+        88.0
+      ],
+      "gaps_mm": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ],
+      "max_slat_error_mm": 0.0,
+      "frame_centers_mm": [
+        -435.0,
+        435.0
+      ],
+      "spans_trim_support_rack_mm": [
+        840.0,
+        840.0,
+        840.0,
+        840.0,
+        840.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 13104,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 840.0,
+      "N": 9,
+      "G": 8.0,
+      "slats_x_mm": [
+        [
+          -420.0,
+          -333.777771
+        ],
+        [
+          -325.777771,
+          -239.555542
+        ],
+        [
+          -231.555557,
+          -145.333328
+        ],
+        [
+          -137.333344,
+          -51.111118
+        ],
+        [
+          -43.111111,
+          43.111111
+        ],
+        [
+          51.111118,
+          137.333344
+        ],
+        [
+          145.333313,
+          231.555542
+        ],
+        [
+          239.555542,
+          325.777771
+        ],
+        [
+          333.777771,
+          420.0
+        ]
+      ],
+      "slat_widths_mm": [
+        86.222229,
+        86.222229,
+        86.222229,
+        86.222225,
+        86.222221,
+        86.222225,
+        86.222229,
+        86.222229,
+        86.222229
+      ],
+      "gaps_mm": [
+        8.0,
+        7.999985,
+        7.999985,
+        8.000008,
+        8.000008,
+        7.999969,
+        8.0,
+        8.0
+      ],
+      "max_slat_error_mm": 3.052e-05,
+      "frame_centers_mm": [
+        -435.0,
+        435.0
+      ],
+      "spans_trim_support_rack_mm": [
+        840.0,
+        840.0,
+        840.0,
+        840.0,
+        840.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 13104,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            435.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 680.0,
+      "N": 8,
+      "G": 5.0,
+      "slats_x_mm": [
+        [
+          -340.0,
+          -259.375
+        ],
+        [
+          -254.375,
+          -173.75
+        ],
+        [
+          -168.75,
+          -88.125
+        ],
+        [
+          -83.125,
+          -2.5
+        ],
+        [
+          2.5,
+          83.125
+        ],
+        [
+          88.125,
+          168.75
+        ],
+        [
+          173.75,
+          254.375
+        ],
+        [
+          259.375,
+          340.0
+        ]
+      ],
+      "slat_widths_mm": [
+        80.625,
+        80.625,
+        80.625,
+        80.625,
+        80.625,
+        80.625,
+        80.625,
+        80.625
+      ],
+      "gaps_mm": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "max_slat_error_mm": 0.0,
+      "frame_centers_mm": [
+        -355.0,
+        355.0
+      ],
+      "spans_trim_support_rack_mm": [
+        680.0,
+        680.0,
+        680.0,
+        680.0,
+        680.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 12808,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -355.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -355.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            355.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            355.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 925.0,
+      "N": 11,
+      "G": 7.0,
+      "slats_x_mm": [
+        [
+          -462.5,
+          -384.772705
+        ],
+        [
+          -377.772736,
+          -300.045441
+        ],
+        [
+          -293.045441,
+          -215.318176
+        ],
+        [
+          -208.318161,
+          -130.590897
+        ],
+        [
+          -123.590897,
+          -45.863628
+        ],
+        [
+          -38.863636,
+          38.863636
+        ],
+        [
+          45.863659,
+          123.590927
+        ],
+        [
+          130.590897,
+          208.318161
+        ],
+        [
+          215.318192,
+          293.045471
+        ],
+        [
+          300.045471,
+          377.772766
+        ],
+        [
+          384.772705,
+          462.5
+        ]
+      ],
+      "slat_widths_mm": [
+        77.727295,
+        77.727295,
+        77.727264,
+        77.727264,
+        77.727268,
+        77.727272,
+        77.727268,
+        77.727264,
+        77.72728,
+        77.727295,
+        77.727295
+      ],
+      "gaps_mm": [
+        6.999969,
+        7.0,
+        7.000015,
+        7.0,
+        6.999992,
+        7.000023,
+        6.999969,
+        7.000031,
+        7.0,
+        6.999939
+      ],
+      "max_slat_error_mm": 6.104e-05,
+      "frame_centers_mm": [
+        -477.5,
+        477.5
+      ],
+      "spans_trim_support_rack_mm": [
+        925.0,
+        925.0,
+        925.0,
+        925.0,
+        925.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 13696,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -477.5,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -477.5,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            477.5,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            477.5,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 800.0,
+      "N": 6,
+      "G": 6.0,
+      "slats_x_mm": [
+        [
+          -400.0,
+          -271.666687
+        ],
+        [
+          -265.666687,
+          -137.333344
+        ],
+        [
+          -131.333344,
+          -3.000023
+        ],
+        [
+          2.999992,
+          131.333313
+        ],
+        [
+          137.333313,
+          265.666626
+        ],
+        [
+          271.666626,
+          399.999939
+        ]
+      ],
+      "slat_widths_mm": [
+        128.333313,
+        128.333344,
+        128.333321,
+        128.333321,
+        128.333313,
+        128.333313
+      ],
+      "gaps_mm": [
+        6.0,
+        6.0,
+        6.000015,
+        6.0,
+        6.0
+      ],
+      "max_slat_error_mm": 6.104e-05,
+      "frame_centers_mm": [
+        -415.0,
+        415.0
+      ],
+      "spans_trim_support_rack_mm": [
+        800.0,
+        800.0,
+        800.0,
+        800.0,
+        800.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 12216,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -415.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -415.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            415.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            415.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 761.0,
+      "N": 14,
+      "G": 4.0,
+      "slats_x_mm": [
+        [
+          -380.5,
+          -329.857117
+        ],
+        [
+          -325.857147,
+          -275.214264
+        ],
+        [
+          -271.214294,
+          -220.571426
+        ],
+        [
+          -216.571411,
+          -165.928558
+        ],
+        [
+          -161.928558,
+          -111.285706
+        ],
+        [
+          -107.28569,
+          -56.642838
+        ],
+        [
+          -52.642838,
+          -1.999983
+        ],
+        [
+          2.000013,
+          52.642868
+        ],
+        [
+          56.642868,
+          107.285721
+        ],
+        [
+          111.285721,
+          161.928574
+        ],
+        [
+          165.928604,
+          216.571457
+        ],
+        [
+          220.571426,
+          271.214294
+        ],
+        [
+          275.214294,
+          325.857178
+        ],
+        [
+          329.857117,
+          380.5
+        ]
+      ],
+      "slat_widths_mm": [
+        50.642883,
+        50.642883,
+        50.642868,
+        50.642853,
+        50.642853,
+        50.642853,
+        50.642855,
+        50.642855,
+        50.642853,
+        50.642853,
+        50.642853,
+        50.642868,
+        50.642883,
+        50.642883
+      ],
+      "gaps_mm": [
+        3.999969,
+        3.999969,
+        4.000015,
+        4.0,
+        4.000015,
+        4.0,
+        3.999996,
+        4.0,
+        4.0,
+        4.000031,
+        3.999969,
+        4.0,
+        3.999939
+      ],
+      "max_slat_error_mm": 6.104e-05,
+      "frame_centers_mm": [
+        -395.5,
+        395.5
+      ],
+      "spans_trim_support_rack_mm": [
+        761.0,
+        761.0,
+        761.0,
+        761.0,
+        761.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 14584,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -395.5,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -395.5,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            395.5,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            395.5,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 950.0,
+      "N": 12,
+      "G": 7.5,
+      "slats_x_mm": [
+        [
+          -475.0,
+          -402.708313
+        ],
+        [
+          -395.208344,
+          -322.916656
+        ],
+        [
+          -315.416656,
+          -243.124985
+        ],
+        [
+          -235.624985,
+          -163.333328
+        ],
+        [
+          -155.833328,
+          -83.541672
+        ],
+        [
+          -76.041672,
+          -3.750011
+        ],
+        [
+          3.750011,
+          76.041672
+        ],
+        [
+          83.541641,
+          155.833298
+        ],
+        [
+          163.333328,
+          235.624985
+        ],
+        [
+          243.125015,
+          315.416687
+        ],
+        [
+          322.916626,
+          395.208313
+        ],
+        [
+          402.708313,
+          475.0
+        ]
+      ],
+      "slat_widths_mm": [
+        72.291687,
+        72.291687,
+        72.291672,
+        72.291656,
+        72.291656,
+        72.29166,
+        72.29166,
+        72.291656,
+        72.291656,
+        72.291672,
+        72.291687,
+        72.291687
+      ],
+      "gaps_mm": [
+        7.499969,
+        7.5,
+        7.5,
+        7.5,
+        7.5,
+        7.500023,
+        7.499969,
+        7.500031,
+        7.500031,
+        7.499939,
+        7.5
+      ],
+      "max_slat_error_mm": 6.104e-05,
+      "frame_centers_mm": [
+        -490.0,
+        490.0
+      ],
+      "spans_trim_support_rack_mm": [
+        950.0,
+        950.0,
+        950.0,
+        950.0,
+        950.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 13992,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -490.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -490.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            490.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            490.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 611.0,
+      "N": 5,
+      "G": 3.0,
+      "slats_x_mm": [
+        [
+          -305.5,
+          -185.700012
+        ],
+        [
+          -182.700012,
+          -62.900002
+        ],
+        [
+          -59.900002,
+          59.900002
+        ],
+        [
+          62.900017,
+          182.700012
+        ],
+        [
+          185.700012,
+          305.5
+        ]
+      ],
+      "slat_widths_mm": [
+        119.799988,
+        119.800011,
+        119.800003,
+        119.799995,
+        119.799988
+      ],
+      "gaps_mm": [
+        3.0,
+        3.0,
+        3.000015,
+        3.0
+      ],
+      "max_slat_error_mm": 1.678e-05,
+      "frame_centers_mm": [
+        -320.5,
+        320.5
+      ],
+      "spans_trim_support_rack_mm": [
+        611.0,
+        611.0,
+        611.0,
+        611.0,
+        611.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 11920,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -320.5,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -320.5,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            320.5,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            320.5,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    },
+    {
+      "version": "0.1.1",
+      "blender": "4.5.3 LTS",
+      "W": 750.0,
+      "N": 7,
+      "G": 6.0,
+      "slats_x_mm": [
+        [
+          -375.0,
+          -273.0
+        ],
+        [
+          -267.0,
+          -165.0
+        ],
+        [
+          -159.0,
+          -57.0
+        ],
+        [
+          -51.0,
+          51.0
+        ],
+        [
+          57.0,
+          159.0
+        ],
+        [
+          165.0,
+          267.0
+        ],
+        [
+          273.0,
+          375.0
+        ]
+      ],
+      "slat_widths_mm": [
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0,
+        102.0
+      ],
+      "gaps_mm": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ],
+      "max_slat_error_mm": 0.0,
+      "frame_centers_mm": [
+        -390.0,
+        390.0
+      ],
+      "spans_trim_support_rack_mm": [
+        750.0,
+        750.0,
+        750.0,
+        750.0,
+        750.0
+      ],
+      "clearance_mm": 260.0,
+      "under_support_mm": 230.0,
+      "parts": 16,
+      "vertices": 12512,
+      "roughness": [
+        0.37,
+        0.32,
+        0.65,
+        0.28
+      ],
+      "rack_rails": 7,
+      "pad_contacts": [
+        {
+          "pad": 9,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 10,
+          "frame": 2,
+          "center_xy_mm": [
+            -390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 11,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            -181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        },
+        {
+          "pad": 12,
+          "frame": 3,
+          "center_xy_mm": [
+            390.0,
+            181.0
+          ],
+          "extent_mm": [
+            32.0,
+            28.0,
+            10.0
+          ],
+          "sample_pairs": 9,
+          "max_abs_gap_mm": 0.0,
+          "max_abs_z_error_mm": 0.0
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

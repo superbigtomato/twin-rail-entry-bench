@@ -2,11 +2,11 @@
 
 参数化家具 GT · v0.1.1 · Blender 4.5.3 LTS
 
-智核工坊独立制作。本件含人工智能辅助生成的模型、渲染图、脚本和说明，参数和验证结果见随附记录。
+座面净宽、排条数量和缝宽均可调。改变净宽时，两侧扶框对称移动，托条和下层鞋架同步伸缩。
 
 ![默认斜视图](proof/01-default.png)
 
-[打开 Blender 原生工程](assets/TwinArch-v0.1.1.blend)　｜　[解题任务](task.md)　｜　[评测读数](verification/acceptance.md)　｜　[制作来源](sources.md)　｜　[使用范围](RIGHTS.md)
+[打开 Blender 原生工程](assets/TwinArch-v0.1.1.blend)　｜　[解题任务](task.md)　｜　[评测读数](verification/acceptance.md)　｜　[制作方式与来源](sources.md)　｜　[使用范围](RIGHTS.md)
 
 **试一试**　先将排条从 7 条改成 9 条，再把净宽从 750 mm 增至 840 mm。缝宽固定在 6 mm 时，单条宽度依次为 102、78、88 mm。观察扶框、托条和鞋架如何随宽度变化，再核对每只脚垫是否仍与对应框脚接触。
 
